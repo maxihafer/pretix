@@ -1,8 +1,8 @@
-FROM pretix/standalone:stable
+FROM pretix/standalone:2026.10.2
 
 USER root
 
-RUN pip3 install pretix-passbook pretix-fontpack-free
+RUN pip3 install pretix-passbook==1.14.2 pretix-fontpack-free==1.11.2
 
 USER pretixuser
 
